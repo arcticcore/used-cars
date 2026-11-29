@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "id": "honda-jazz-gk",
+  "brand": "Honda",
+  "model": "Jazz",
+  "generation": "GK",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "Jazz GK passar den som vill kunna lasta höga saker i en liten bil. Baksätets sittdynor kan fällas upp så att lasten står på golvet. I ADAC:s prov av den manuella 1,3-litersmotorn krävde snabba omkörningar höga varv, med mer motorljud som följd. De tyska besiktningsresultaten var starka för klassen. Vid visningen är det ändå värt att be om ett batteritest eftersom ett urladdat startbatteri ofta låg bakom vägassistans för generationen.",
+  "researchTasks": [
+    "Bekräfta hos Honda Sverige vilka chassinummer som omfattas av krockkuddekampanjen.",
+    "Komplettera med Hondas svenska serviceplan för CVT-vätskan och med svenska verkstadsdata för respektive växellåda."
+  ],
+  "variants": [
+    {
+      "id": "13-ivtec",
+      "label": "1.3 i-VTEC 102 hk",
+      "engineCodes": [
+        "L13B2"
+      ],
+      "fuel": "petrol",
+      "yearFrom": 2016,
+      "yearTo": 2016,
+      "transmission": "Sexväxlad manuell eller steglös automat (CVT)",
+      "timingDrive": "chain",
+      "sourceIds": [
+        "test",
+        "manuell",
+        "cvt"
+      ],
+      "buyerSummary": "Fyracylindrig bensinmotor med kamkedja. Med manuell låda kan du behöva växla ned vid omkörning. För en automat, be om serviceunderlag för CVT-lådan och provkör den både kall och varm."
+    }
+  ],
+  "issues": [
+    {
+      "id": "airbag",
+      "title": "Kontrollera om krockkudden behöver åtgärdas igen",
+      "category": "other",
+      "kind": "general-check",
+      "description": "ADAC redovisar en Takata-kampanj där vissa bilar tidigare hade fått en gasgenerator av samma konstruktion som den ursprungliga. Ett äldre verkstadskvitto kan därför behöva följas upp.",
+      "symptoms": [
+        "Det finns ett kvitto på ett tidigare byte men inget aktuellt besked om återkallelser."
+      ],
+      "advice": "Slå upp chassinumret hos Honda Sverige och be verkstaden bekräfta om någon åtgärd är öppen.",
+      "sourceIds": [
+        "guide",
+        "honda"
+      ],
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Vissa Jazz i ADAC:s tyska kampanjunderlag. Svensk tillämplighet beror på chassinumret."
+      },
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "startbatteri",
+      "title": "Be om ett belastningstest av startbatteriet",
+      "category": "other",
+      "kind": "known-problem",
+      "description": "ADAC lyfter urladdade startbatterier som återkommande orsak till driftstopp på Jazz från 2015–2020.",
+      "symptoms": [
+        "Startmotorn går långsamt eller säljaren har behövt starthjälp flera gånger."
+      ],
+      "advice": "Be att få starta bilen kall. Vid upprepade urladdningar bör en verkstad kontrollera både batteriets skick och laddningen.",
+      "sourceIds": [
+        "guide"
+      ],
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Jazz i tyskt vägassistansunderlag 2015–2020, inklusive guidens årsmodell 2016."
+      },
+      "action": "check"
+    },
+    {
+      "id": "tandstift",
+      "title": "Följ upp ojämn motorgång",
+      "category": "engine",
+      "kind": "known-problem",
+      "description": "Tändstift finns bland de felkällor som ADAC pekar ut för Jazz 2015–2019.",
+      "symptoms": [
+        "Motorn rycker vid acceleration eller går ojämnt på tomgång."
+      ],
+      "advice": "Be om kvitto på tändstiftsservice. Låt verkstad läsa felkoder och fastställa orsaken om motorn misständer.",
+      "sourceIds": [
+        "guide"
+      ],
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [
+          "13-ivtec"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Jazz med bensinmotor i ADAC:s underlag 2015–2019. Ingen separat felfrekvens anges för 2016."
+      },
+      "action": "resolve-before-buying"
+    }
+  ],
+  "sources": [
+    {
+      "id": "test",
+      "title": "ADAC:s test av Jazz 1.3 i-VTEC Elegance",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/jazz/4generation/250155/",
+      "kind": "independent-test",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": "guide",
+      "title": "ADAC:s begagnatguide för Jazz 2015–2020",
+      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0506-honda-jazz-2015-2020-bericht.pdf",
+      "kind": "independent-test",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": "honda",
+      "title": "Honda Sveriges kontroll av återkallelser och uppdateringar",
+      "url": "https://www.honda.se/cars/owners/recalls-and-updates.html",
+      "kind": "manufacturer",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": "manuell",
+      "title": "Blocket, Jazz manuell vid 10 574 mil",
+      "url": "https://www.blocket.se/mobility/item/28488670",
+      "kind": "market-listings",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": "lagmil",
+      "title": "Blocket, Jazz manuell vid 3 900 mil",
+      "url": "https://www.blocket.se/mobility/item/25910887",
+      "kind": "market-listings",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": "cvt",
+      "title": "Blocket, Jazz CVT vid 20 500 mil",
+      "url": "https://www.blocket.se/mobility/item/26723501",
+      "kind": "market-listings",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": "gpt-6.2-astra",
+    "generatedAt": "2026-11-29",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2016,
+    "to": 2016
+  },
+  "priceObservations": [
+    {
+      "label": "Jazz 1.3 i-VTEC, manuell, annonspris.",
+      "year": 2016,
+      "mileageMil": 10574,
+      "priceSek": 99000,
+      "observedAt": "2026-11-29",
+      "sourceIds": [
+        "manuell"
+      ]
+    },
+    {
+      "label": "Jazz 1.3 i-VTEC, manuell, annonspris.",
+      "year": 2016,
+      "mileageMil": 3900,
+      "priceSek": 109900,
+      "observedAt": "2026-11-29",
+      "sourceIds": [
+        "lagmil"
+      ]
+    },
+    {
+      "label": "Jazz 1.3 i-VTEC, cvt, annonspris.",
+      "year": 2016,
+      "mileageMil": 20500,
+      "priceSek": 89900,
+      "observedAt": "2026-11-29",
+      "sourceIds": [
+        "cvt"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "Går baksätet att fälla och låsa i båda lägena?",
+    "Startar motorn utan starthjälp efter en natt på parkeringen?",
+    "Hur känns motor och växellåda vid acceleration upp till landsvägsfart?",
+    "Finns servicekvitton och aktuellt besked om återkallelser från Honda?"
+  ]
+}
