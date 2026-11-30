@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 2,
+  "id": "toyota-avensis-t27",
+  "brand": "Toyota",
+  "model": "Avensis",
+  "generation": "T27",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "Avensis T27 är en rymlig kombi för den som prioriterar bagageutrymme och bekväma framstolar. ADAC uppskattade även bromsarna men fann bilen mindre smidig att parkera på grund av vändcirkeln och sikten. Två svenska bensinautomater från 2012 låg under 100 000 kr. Båda hade passerat 22 000 mil, så jämför servicekvitton och besiktningsprotokoll när du bedömer priset.",
+  "researchTasks": [
+    "Komplettera med svenska verkstadsuppgifter om fel och reparationskostnader för Valvematic och Multidrive S vid höga miltal.",
+    "Bekräfta öppna kampanjer för det enskilda exemplaret med Toyota Sverige."
+  ],
+  "variants": [
+    {
+      "id": "18-valvematic",
+      "label": "1.8 Valvematic 147 hk",
+      "fuel": "petrol",
+      "engineCodes": [
+        "2ZR-FAE"
+      ],
+      "timingDrive": "chain",
+      "yearFrom": 2012,
+      "yearTo": 2012,
+      "transmission": "Multidrive S, steglös automat (CVT) i guidens urval",
+      "sourceIds": [
+        "motor",
+        "kedja",
+        "adac",
+        "b"
+      ],
+      "buyerSummary": "Fyracylindrig bensinmotor utan turbo, med kamkedja. När du accelererar hårt kan den steglösa lådan hålla kvar ett högt motorvarv medan farten ökar. Prova också lugn acceleration och backning och be en verkstad bedöma eventuella ryck."
+    }
+  ],
+  "issues": [
+    {
+      "id": "batteri",
+      "title": "Prova kallstart och kontrollera startbatteriet",
+      "kind": "known-problem",
+      "description": "I ADAC:s vägassistansstatistik finns startbatteriet med bland felkällorna för Avensis som först registrerades 2012.",
+      "category": "other",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Kombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Tyskt underlag för bland annat första registreringsår 2012, samtliga motorer."
+      },
+      "symptoms": [
+        "Startmotorn går långsamt eller bilen har behövt starthjälp."
+      ],
+      "advice": "Be om ett belastningstest. Vid återkommande urladdning bör verkstaden även mäta laddningen.",
+      "sourceIds": [
+        "adac"
+      ],
+      "action": "check"
+    },
+    {
+      "id": "ljus",
+      "title": "Kontrollera ljusbild och lampor",
+      "kind": "known-problem",
+      "description": "Avensis fick överlag bra resultat i tysk kontrollbesiktning. Belysningen var en av få punkter som ibland gav anmärkningar.",
+      "category": "other",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Kombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "T27 från 2009–2018 i tyskt besiktningsunderlag."
+      },
+      "symptoms": [
+        "Ojämn ljusbild, släckt lampa eller tidigare ljusanmärkning."
+      ],
+      "advice": "Testa halvljus, helljus och bakljus. Jämför med senaste besiktningsprotokollet.",
+      "sourceIds": [
+        "adac"
+      ],
+      "action": "check"
+    },
+    {
+      "id": "kampanj",
+      "title": "Slå upp återkallelser med bilens chassinummer",
+      "kind": "general-check",
+      "description": "Toyota redovisade 2012 en bakvagnskampanj i Spanien för Avensis byggda november 2008–januari 2011. Kampanjåret kan därför lätt förväxlas med bilens modellår.",
+      "category": "other",
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Kombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Alla exemplar i urvalet kan kontrolleras. Den spanska bakvagnskampanjen avsåg tidigare produktion."
+      },
+      "symptoms": [
+        "Säljaren saknar aktuellt besked om återkallelser."
+      ],
+      "advice": "Använd Toyota Sveriges kontroll med bilens chassinummer. Be verkstaden dokumentera eventuella kvarstående åtgärder.",
+      "sourceIds": [
+        "kampanj",
+        "toyota-se"
+      ],
+      "action": "resolve-before-buying"
+    }
+  ],
+  "sources": [
+    {
+      "id": "adac",
+      "title": "ADAC:s begagnatguide för Avensis 2009–2018",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0343-toyota-avensis-2009-2018-bericht.pdf",
+      "kind": "independent-test",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "motor",
+      "title": "Toyotas tekniska specifikation för 1.8 Valvematic",
+      "url": "https://media.toyota.co.uk/toyota-presents-the-new-avensis-built-in-britain/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "kedja",
+      "title": "ADAC:s specifikation för Avensis 1.8 Multidrive S från 2012",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/avensis/t27-facelift/230752/",
+      "kind": "independent-test",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "kampanj",
+      "title": "Toyota Spaniens besked om bakvagnskampanjen",
+      "url": "https://prensa.toyota.es/toyota-anuncia-una-accin-preventiva-en-sus-modelos-rav4-avensis-y-auris/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "toyota-se",
+      "title": "Toyota Sveriges återkallelsekontroll",
+      "url": "https://www.toyota.se/forms/recall",
+      "kind": "manufacturer",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "a",
+      "title": "Blocket, Avensis 1.8 Business",
+      "url": "https://www.blocket.se/mobility/item/27404513",
+      "kind": "market-listings",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "b",
+      "title": "Blocket, Avensis 1.8 Multidrive S Executive",
+      "url": "https://www.blocket.se/mobility/item/27953382",
+      "kind": "market-listings",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": "gpt-6.2-astra",
+    "generatedAt": "2026-11-30",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2012,
+    "to": 2012
+  },
+  "priceObservations": [
+    {
+      "label": "1.8 Business, automat",
+      "year": 2012,
+      "mileageMil": 25048,
+      "priceSek": 89900,
+      "observedAt": "2026-11-30",
+      "sourceIds": [
+        "a"
+      ]
+    },
+    {
+      "label": "1.8 Executive Multidrive S. Frivillig hemleverans från 2 000 kr",
+      "year": 2012,
+      "mileageMil": 22600,
+      "priceSek": 79900,
+      "observedAt": "2026-11-30",
+      "sourceIds": [
+        "b"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "Stämmer miltalen på servicekvitton och besiktningsprotokoll överens?",
+    "Hur startar bilen efter en natt utan laddning?",
+    "Går det mjukt att backa och köra iväg med varm växellåda?",
+    "Fungerar belysningen och har Toyota kontrollerat chassinumret?"
+  ]
+}
