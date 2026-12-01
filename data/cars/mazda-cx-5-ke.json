@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "id": "mazda-cx-5-ke",
+  "brand": "Mazda",
+  "model": "CX-5",
+  "generation": "KE",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "CX-5 KE har gott om plats även i baksätet. Den starka dieseln med automat och fyrhjulsdrift passar för släp, men stor vändcirkel och begränsad sikt märks på trånga parkeringar. Två svenska annonser för modellår 2014 låg kring 100 000 kr vid ungefär 18 000–19 000 mil. Be särskilt om verkstadens besked om spridarna och motorns oljetryck.",
+  "researchTasks": [
+    "Verifiera motorkod och kamdrivning för svenska exemplar mot Mazdas verkstadsunderlag.",
+    "Komplettera med svenska verkstadsdata om automatlådan och kostnader vid konstaterade motorfel."
+  ],
+  "variants": [
+    {
+      "id": "diesel-175",
+      "label": "2.2 SKYACTIV-D 175 hk AWD",
+      "fuel": "diesel",
+      "engineCodes": [],
+      "timingDrive": "unknown",
+      "yearFrom": 2014,
+      "yearTo": 2014,
+      "transmission": "Automat, fyrhjulsdrift",
+      "sourceIds": [
+        "adac",
+        "malmo",
+        "handen"
+      ],
+      "buyerSummary": "Motorn ger 420 Nm vid 2 000 varv/min. Det ger dragkraft utan att du behöver varva högt. Kontrollera tillåten släpvagnsvikt i bilens registreringsbevis. Prisjämförelsen gäller denna dieselautomat."
+    }
+  ],
+  "issues": [
+    {
+      "id": "spridare",
+      "title": "Spridarnas infästning kan påverka oljetrycket",
+      "kind": "known-problem",
+      "description": "Mazda beskriver hur en otät spridare kan släppa förbi förbränningsgaser. Avlagringar kan då täppa till oljesilen så att motorn förlorar smörjningen.",
+      "category": "engine",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [
+          "diesel-175"
+        ],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Vissa dieselbilar i en internationell kampanj som omfattade Europa. Mazda avgör vilka åtgärder som gäller för chassinumret."
+      },
+      "symptoms": [
+        "Oljetrycksvarning eller tidigare verkstadsanmärkning om lågt oljetryck."
+      ],
+      "advice": "Stäng av motorn vid oljetrycksvarning. Be Mazda kontrollera kampanjstatus och om oljetrycket mättes när spridarna åtgärdades.",
+      "sourceIds": [
+        "mazda",
+        "vin"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "kamaxel",
+      "title": "Kontrollera byggdatum vid uppgifter om turbo- eller kamaxelbyte",
+      "kind": "known-problem",
+      "description": "ADAC rapporterar kamaxelslitage och följdskador på turbon hos tidiga dieslar.",
+      "category": "engine",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [
+          "diesel-175"
+        ],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Gäller tidig produktion till och med delar av 2013. En bil annonserad som modellår 2014 kan vara byggd året före."
+      },
+      "symptoms": [
+        "Servicehistoriken visar ett turbobyte men saknar förklaring till haveriet."
+      ],
+      "advice": "Be om byggdatum och verkstadsfakturan. Fråga vad verkstaden fann när den undersökte orsaken till turboskadan.",
+      "sourceIds": [
+        "adac"
+      ],
+      "action": "check"
+    },
+    {
+      "id": "baklucka",
+      "title": "Bakluckans gasfjädrar kan brista av rost",
+      "kind": "known-problem",
+      "description": "ADAC redovisar en återkallelse där gasfjäderns ändstycke kunde rosta sönder. Luckan kunde då falla.",
+      "category": "rust",
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Vissa bilar i generationen. Kontrollera kampanjstatus hos Mazda i Sverige."
+      },
+      "symptoms": [
+        "Luckan sjunker eller hålls inte kvar i öppet läge."
+      ],
+      "advice": "Undvik att stå under en lucka som sjunker. Be Mazda kontrollera om gasfjädrarna ska bytas och om arbetet redan är gjort.",
+      "sourceIds": [
+        "adac",
+        "vin"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "leder",
+      "title": "Glapp i styrning och hjulupphängning",
+      "kind": "known-problem",
+      "description": "ADAC lyfter slitna styr- och hjulupphängningsleder i den tyska besiktningsstatistiken.",
+      "category": "other",
+      "priority": 4,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Besiktningsunderlaget gäller hela generationen och flera motorer."
+      },
+      "symptoms": [
+        "Besiktningsprotokollet nämner glapp, eller det klonkar över ojämnheter."
+      ],
+      "advice": "Be verkstaden lokalisera glappet och prissätta åtgärden före köp.",
+      "sourceIds": [
+        "adac"
+      ],
+      "action": "check"
+    }
+  ],
+  "sources": [
+    {
+      "id": "adac",
+      "title": "ADAC:s begagnatguide för första generationens CX-5",
+      "url": "https://assets.adac.de/Autodatenbank/GWInfo/gw0302-mazda-cx-5-2012-2017-bericht.pdf",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": "mazda",
+      "title": "Mazdas återkallelserapport om dieselmotorerna",
+      "url": "https://static.nhtsa.gov/odi/frcl/2017/FRCL-17F044-3247.pdf",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": "vin",
+      "title": "Mazda Sveriges kontroll av återkallelser och servicekampanjer",
+      "url": "https://www.mazda.se/agare/handbocker-och-videor/aterkallelse/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": "malmo",
+      "title": "Blocket, CX-5 dieselautomat i Malmö",
+      "url": "https://www.blocket.se/mobility/item/28226632",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": "handen",
+      "title": "Blocket, CX-5 dieselautomat i Handen",
+      "url": "https://www.blocket.se/mobility/item/27390113",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": null,
+    "generatedAt": "2026-12-01",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2014,
+    "to": 2014
+  },
+  "priceObservations": [
+    {
+      "label": "2.2 diesel 175 hk AWD automat, Malmö",
+      "year": 2014,
+      "mileageMil": 19097,
+      "priceSek": 99900,
+      "observedAt": "2026-12-01",
+      "sourceIds": [
+        "malmo"
+      ]
+    },
+    {
+      "label": "2.2 diesel 175 hk AWD automat, Handen, registreringsavgift tillkommer enligt annonsen",
+      "year": 2014,
+      "mileageMil": 17959,
+      "priceSek": 99900,
+      "observedAt": "2026-12-01",
+      "sourceIds": [
+        "handen"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "Vilket byggdatum och vilka utförda kampanjer kan Mazda bekräfta?",
+    "Finns verkstadens underlag om spridare, oljetryck och eventuellt turbobyte?",
+    "Växlar automaten mjukt även efter att bilen blivit varm?",
+    "Håller sig bakluckan uppe och finns kvitto på eventuellt byte av gasfjädrar?",
+    "Finns anmärkningar om glapp i det senaste besiktningsprotokollet?"
+  ]
+}
