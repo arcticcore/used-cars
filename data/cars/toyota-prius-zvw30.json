@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "id": "toyota-prius-zvw30",
+  "brand": "Toyota",
+  "model": "Prius",
+  "generation": "III (ZVW30)",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "Prius III passar stadspendlaren som vill kunna rulla tyst på el utan laddplats. Vi Bilägare uppskattade den låga förbrukningen under sin provtur men tyckte att instrumenten var svåra att läsa. Tre svenska exemplar av modellår 2011 annonserades för 89 900–99 900 kr. Vid de här miltalen är en färsk rapport om hybridbatteriet värdefull när du jämför bilarna.",
+  "researchTasks": [
+    "Komplettera med svenska verkstadsuppgifter om misständningar, batteribyten och reparationskostnader vid höga miltal.",
+    "Kontrollera svensk kampanjhistorik för tank och krockgardiner mot bilens chassinummer."
+  ],
+  "variants": [
+    {
+      "id": "18-hybrid",
+      "label": "1.8 Hybrid CVT 136 hk",
+      "fuel": "hybrid",
+      "engineCodes": [
+        "2ZR-FXE"
+      ],
+      "timingDrive": "chain",
+      "yearFrom": 2011,
+      "yearTo": 2011,
+      "transmission": "Elektroniskt styrd steglös automat (e-CVT)",
+      "buyerSummary": "Fem­dörrars halvkombi med bensinmotor på 99 hk och en sammanlagd systemeffekt på 136 hk. Batteriet får energi bland annat när bilen bromsar. Den här versionen saknar ladduttag och brukar annonseras som Hybrid CVT.",
+      "sourceIds": [
+        "spec",
+        "test",
+        "kedja",
+        "a"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "omvandlare",
+      "title": "Kontrollera att hybridsystemets programvara är uppdaterad",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "Spänningsomvandlaren kan skadas av värmebelastning. Toyota återkallade berörda bilar för att uppdatera styrningen.",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [
+          "18-hybrid"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Brittisk kampanj för vissa Prius byggda mars 2009–februari 2014. Toyota kan kontrollera en svensk bil via chassinumret."
+      },
+      "symptoms": [
+        "Hybridvarning, minskad drivkraft eller i enstaka fall drivbortfall."
+      ],
+      "advice": "Be om Toyotas besked om både utförda och öppna kampanjer. Låt verkstad utreda varje aktiv hybridvarning före köp.",
+      "sourceIds": [
+        "inverter"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "tank",
+      "title": "Bränsle kan läcka vid full tank",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "En kanal i tankens enhet för bensinångor kunde spricka. Toyota bytte enheten på berörda bilar.",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [
+          "18-hybrid"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Vissa brittiska Prius ingick i en kampanj med flera modeller 2016. Individuell kontroll krävs i Sverige."
+      },
+      "symptoms": [
+        "Bensinlukt eller bränsleläckage efter tankning."
+      ],
+      "advice": "Avstå från provkörning vid misstänkt läckage och be säljaren ordna verkstadskontroll.",
+      "sourceIds": [
+        "tank"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "gardin",
+      "title": "Kontrollera kampanjen för krockgardinerna",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "En svets i gasgeneratorn kunde spricka. Toyota monterade skyddsfästen för att hindra delar från att komma in i kupén.",
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [
+          "18-hybrid"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Vissa brittiska exemplar byggda oktober 2008–augusti 2012. Kontrollera svensk tillämplighet med Toyota."
+      },
+      "symptoms": [
+        "Felet kan sakna synliga tecken vid visning."
+      ],
+      "advice": "Be Toyota slå upp bilens chassinummer och dokumentera om åtgärden behövs eller är utförd.",
+      "sourceIds": [
+        "tank"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "motor",
+      "title": "Ojämn gång vid lätt gaspådrag",
+      "kind": "known-problem",
+      "category": "engine",
+      "description": "Toyota beskriver misständningar när avgasåterföringen är aktiv. Verkstadsmeddelandet pekar ut insugningsröret som en möjlig förklaring.",
+      "priority": 4,
+      "appliesTo": {
+        "variantIds": [
+          "18-hybrid"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Amerikanskt verkstadsunderlag för Prius 2010–2015 med 2ZR-FXE. Svensk felfrekvens är okänd."
+      },
+      "symptoms": [
+        "Bensinmotorn rycker vid lätt acceleration eller motorlampan lyser."
+      ],
+      "advice": "Be om felkoder och verkstadsdiagnos. Kontrollera att en tidigare reparation löste problemet.",
+      "sourceIds": [
+        "egr"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "batteri",
+      "title": "Be om hybridbatteriets testresultat",
+      "kind": "general-check",
+      "category": "other",
+      "description": "Toyotas hybridhälsokontroll omfattar bland annat belastningstest, isolering och kylsystem. Resultaten samlas i en rapport.",
+      "priority": 5,
+      "appliesTo": {
+        "variantIds": [
+          "18-hybrid"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Alla hybrider i urvalet. Modellår 2011 har passerat Toyotas åldersgräns för förlängd hybridbatterigaranti."
+      },
+      "symptoms": [
+        "Rapport saknas eller ett tidigare test visar en avvikelse."
+      ],
+      "advice": "Jämför rapportens datum och miltal med dagens. Be en hybridverkstad förklara eventuella avvikelser.",
+      "sourceIds": [
+        "service"
+      ],
+      "action": "check"
+    }
+  ],
+  "sources": [
+    {
+      "id": "spec",
+      "title": "Toyotas tekniska specifikation för tredje generationens Prius",
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/Prius-gen3-UK-launch-pack-2009.pdf",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "test",
+      "title": "Vi Bilägares svenska provkörning av Prius III",
+      "url": "https://www.vibilagare.se/test/biltester/provkorning/toyota-prius-en-effektivare-hybrid-2734",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "inverter",
+      "title": "Toyotas brittiska återkallelse för hybridsystemets spänningsomvandlare",
+      "url": "https://media.toyota.co.uk/toyota-recalls-prius-models-correct-potential-boost-converter-software-issue/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "tank",
+      "title": "Toyotas brittiska kampanjer för tank och krockgardiner",
+      "url": "https://media.toyota.co.uk/toyota-and-lexus-announces-vehicle-recalls/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "service",
+      "title": "Toyota Sveriges beskrivning av hybridhälsokontrollen",
+      "url": "https://www.toyota.se/service-verkstad/hybridservice",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "egr",
+      "title": "Toyotas amerikanska verkstadsmeddelande om misständning vid lätt gaspådrag",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2015/SB-10093949-5448.pdf",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "a",
+      "title": "Blocket, Prius Hybrid CVT i Staffanstorp",
+      "url": "https://www.blocket.se/mobility/item/27222505",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "b",
+      "title": "Blocket, Prius Hybrid CVT i Örebro",
+      "url": "https://www.blocket.se/mobility/item/21440893",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": "kedja",
+      "title": "Blocket, Prius Hybrid CVT i Hisings Kärra",
+      "url": "https://www.blocket.se/mobility/item/27369385",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": null,
+    "generatedAt": "2026-12-03",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2011,
+    "to": 2011
+  },
+  "priceObservations": [
+    {
+      "label": "1.8 Hybrid CVT, Staffanstorp",
+      "year": 2011,
+      "mileageMil": 16111,
+      "priceSek": 99900,
+      "observedAt": "2026-12-03",
+      "sourceIds": [
+        "a"
+      ]
+    },
+    {
+      "label": "1.8 Hybrid CVT, Örebro",
+      "year": 2011,
+      "mileageMil": 21879,
+      "priceSek": 89900,
+      "observedAt": "2026-12-03",
+      "sourceIds": [
+        "b"
+      ]
+    },
+    {
+      "label": "1.8 Hybrid CVT, Hisings Kärra",
+      "year": 2011,
+      "mileageMil": 20355,
+      "priceSek": 89900,
+      "observedAt": "2026-12-03",
+      "sourceIds": [
+        "kedja"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "När och vid vilket miltal testades hybridbatteriet senast?",
+    "Vilka återkallelser visar Toyotas uppgifter för just den här bilen?",
+    "Går bensinmotorn jämnt när du accelererar försiktigt?",
+    "Kan du läsa instrumenten tydligt från din körställning?"
+  ]
+}
