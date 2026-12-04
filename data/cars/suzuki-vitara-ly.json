@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 2,
+  "id": "suzuki-vitara-ly",
+  "brand": "Suzuki",
+  "model": "Vitara",
+  "generation": "LY",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "Vitara är en kort SUV som med AllGrip kan skicka kraft till bakhjulen när framhjulen tappar greppet. I Vi Bilägares svenska provkörning hjälpte det i snö, men bensinmotorn kändes svag på landsväg och den femväxlade lådan gav högt varvtal i motorvägsfart. En fyrhjulsdriven bil från 2015 annonserades för 99 500 kr vid 21 400 mil. Lyft bilen och undersök rostskyddet före köp.",
+  "researchTasks": [
+    "Komplettera med svenska verkstadsuppgifter om koppling och fyrhjulsdrift på exemplar som gått över 20 000 mil.",
+    "Verifiera vilka svenska bilar som omfattas av kampanjerna för bakvagn och motorstyrning."
+  ],
+  "variants": [
+    {
+      "id": "16-2wd",
+      "label": "1.6 VVT 120 hk 2WD",
+      "fuel": "petrol",
+      "engineCodes": [
+        "M16A"
+      ],
+      "timingDrive": "chain",
+      "yearFrom": 2015,
+      "yearTo": 2015,
+      "transmission": "Femväxlad manuell",
+      "buyerSummary": "Framhjulsdriven bensinversion med samma motoreffekt som AllGrip. Kontrollera drivningen i fordonsuppgifterna när du jämför annonser.",
+      "sourceIds": [
+        "spec",
+        "adac",
+        "prov",
+        "b"
+      ]
+    },
+    {
+      "id": "16-allgrip",
+      "label": "1.6 VVT 120 hk AllGrip",
+      "fuel": "petrol",
+      "engineCodes": [
+        "M16A"
+      ],
+      "timingDrive": "chain",
+      "yearFrom": 2015,
+      "yearTo": 2015,
+      "transmission": "Femväxlad manuell",
+      "buyerSummary": "Fyrhjulsdriven bensinversion utan turbo. Prova om dragkraften vid omkörning och ljudnivån på högsta växeln passar din körning.",
+      "sourceIds": [
+        "spec",
+        "adac",
+        "prov",
+        "a"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "bakaxel",
+      "title": "Infästningen till bakaxeln kan lossna",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "Suzuki uppger att två skruvar i bakhjulsupphängningen behövde bytas på vissa exemplar. Enligt ADAC kunde de ursprungliga skruvarna lossna och påverka köregenskaperna.",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Nederländsk kampanj för vissa bilar byggda 29 oktober–17 december 2015. Tillverkningsdatum och chassinummer avgör om frågan gäller bilen."
+      },
+      "symptoms": [
+        "Det kan saknas tydliga tecken vid en kort provkörning."
+      ],
+      "advice": "Be en Suzukiverkstad kontrollera chassinumret och bekräfta om skruvarna har bytts eller behöver bytas.",
+      "sourceIds": [
+        "kampanj",
+        "adac"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "rost",
+      "title": "Undersök balkar och området bakom framskärmarna",
+      "kind": "known-problem",
+      "category": "rust",
+      "description": "Vi Bilägare gav rostskyddet 2 av 5. På testbilen saknades behandling inne i balkar och hålrum. Material i framskärmarna kunde hålla kvar fukt, medan skärmkanterna bak var utformade så att smuts inte lätt samlades.",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Svenskt rosttest av ett nytt exemplar 2015. Skicket i dag beror också på användning och eventuell efterbehandling."
+      },
+      "symptoms": [
+        "Synlig rost kring balkar eller fuktigt material bakom innerskärmarna."
+      ],
+      "advice": "Be om bilder eller kvitto på tidigare rostskydd och låt en verkstad undersöka balkarna på lyft.",
+      "sourceIds": [
+        "rost"
+      ],
+      "action": "check"
+    },
+    {
+      "id": "motorlampa",
+      "title": "Motorlampan kan utebli vid givarfel",
+      "kind": "known-problem",
+      "category": "engine",
+      "description": "ADAC redovisar att motorlampan på berörda bilar kunde förbli släckt vid fel på givaren för insugsluftens temperatur. Åtgärden var ny programvara i motorstyrningen.",
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Tysk kampanj för vissa Vitara byggda 23 januari 2015–25 september 2016. Rapporten specificerar inte motorvariant."
+      },
+      "symptoms": [
+        "Givarfel kan finnas utan att lampan varnar under körning."
+      ],
+      "advice": "Be Suzuki kontrollera om uppdateringen gäller bilen och om den har utförts.",
+      "sourceIds": [
+        "adac"
+      ],
+      "action": "check"
+    }
+  ],
+  "sources": [
+    {
+      "id": "spec",
+      "title": "Suzukis specifikation för Vitaras motorer och växellådor 2015",
+      "url": "https://media.prd.suzuki.nl/media/documents/Suzuki_Vitara-specificatieprijslijst_juli2015.pdf",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": "adac",
+      "title": "ADAC:s tekniska data för 1.6 och kampanjhistorik för Vitara LY",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/suzuki/vitara/2generation/250208/",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": "prov",
+      "title": "Vi Bilägares provkörning av Vitara AllGrip i Sverige",
+      "url": "https://www.vibilagare.se/test/biltester/provkorning/provkorning-suzuki-vitara-2015",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": "rost",
+      "title": "Vi Bilägares rosttest av Vitara 2015",
+      "url": "https://www.vibilagare.se/test/rost/rosttest-suzuki-vitara-2015",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": "kampanj",
+      "title": "Suzuki Nederländernas återkallelse för bakhjulsupphängningen",
+      "url": "https://admin.prd.suzuki.nl/auto/service/terugroepacties/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": "a",
+      "title": "Blocket, Vitara AllGrip i Aspås",
+      "url": "https://www.blocket.se/mobility/item/27341523",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": "b",
+      "title": "Blocket, tvåhjulsdriven Vitara i Kalmar",
+      "url": "https://www.blocket.se/mobility/item/28687928",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": null,
+    "generatedAt": "2026-12-04",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2015,
+    "to": 2015
+  },
+  "priceObservations": [
+    {
+      "label": "1.6 VVT AllGrip, manuell",
+      "year": 2015,
+      "mileageMil": 21400,
+      "priceSek": 99500,
+      "observedAt": "2026-12-04",
+      "sourceIds": [
+        "a"
+      ]
+    },
+    {
+      "label": "1.6 bensin, manuell, tvåhjulsdrift",
+      "year": 2015,
+      "mileageMil": 18400,
+      "priceSek": 119900,
+      "observedAt": "2026-12-04",
+      "sourceIds": [
+        "b"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "Vilka kampanjer har Suzuki kontrollerat mot chassinumret?",
+    "Hur ser balkar och framskärmar ut när bilen står på lyft?",
+    "Tar kopplingen jämnt och går alla fem växlar i utan missljud?",
+    "Är motorljudet och accelerationen på landsväg acceptabla för dig?"
+  ]
+}
