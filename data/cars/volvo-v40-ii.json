@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "id": "volvo-v40-ii",
+  "brand": "Volvo",
+  "model": "V40",
+  "generation": "II",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "V40 D2 passar bäst för den som kör längre sträckor och prioriterar bra framstolar. I Auto Bilds begagnattest fick långa passagerare ont om höjd i baksätet, och den höga lasttröskeln gjorde tunga lyft besvärliga. Tre manuella dieselbilar av modellår 2016 annonserades för 99 900 kr före eventuella avgifter. Vid de här miltalen kan kvittot på kamremsbytet vara avgörande för vilken bil som är det bättre köpet.",
+  "researchTasks": [
+    "Komplettera med svenska prisuppgifter för kamremsbyte och byte av bakvagnsbussningar.",
+    "Verifiera hos Volvo vilka svenska exemplar som berörs av insugskampanjen."
+  ],
+  "variants": [
+    {
+      "id": "d2-120",
+      "label": "D2 2.0 diesel 120 hk",
+      "fuel": "diesel",
+      "engineCodes": [
+        "D4204T8"
+      ],
+      "timingDrive": "belt",
+      "yearFrom": 2016,
+      "yearTo": 2016,
+      "transmission": "Manuell",
+      "buyerSummary": "Guiden gäller den fyrcylindriga tvålitersdieseln med manuell låda. D2 förekommer även med andra motorer. Kontrollera motorkoden innan du jämför serviceintervall eller beställer delar.",
+      "sourceIds": [
+        "volvo",
+        "rem",
+        "pris-a"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "insug",
+      "title": "Kontrollera återkallelsen för insuget",
+      "kind": "known-problem",
+      "category": "engine",
+      "description": "På vissa fyrcylindriga dieslar kunde insugets plast deformeras av värme, med risk för brand. Volvo kontaktade bland annat brittiska ägare till berörda bilar.",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [
+          "d2-120"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Vissa fyrcylindriga dieslar av modellår 2014–2019 i brittiskt underlag. En svensk D2 från 2016 måste kontrolleras individuellt."
+      },
+      "symptoms": [
+        "Kampanjen kan vara öppen även om bilen går normalt."
+      ],
+      "advice": "Be en Volvohandlare kontrollera bilens chassinummer och lämna besked om utförda och öppna åtgärder. Volvos svenska webbsökning börjar vid modellår 2020.",
+      "sourceIds": [
+        "volvo-uk",
+        "kampanj",
+        "begtest"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "kamrem",
+      "title": "Kontrollera datum och miltal för kamremsbytet",
+      "kind": "general-check",
+      "category": "engine",
+      "description": "Volvo kortade bytesintervallet för kamrem och multirem på de fyrcylindriga VEA-dieslarna till högst 10 år eller 15 000 mil, beroende på vad som inträffar först.",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [
+          "d2-120"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "D2 med fyrcylindrig VEA-diesel i urvalet. Ålder kan avgöra även under 15 000 mil."
+      },
+      "symptoms": [
+        "Serviceboken är stämplad men det saknas underlag för själva rembytet."
+      ],
+      "advice": "Be om fakturan med datum, mätarställning och vilka remmar som byttes. Låt Volvo fastställa nästa byte om historiken är oklar.",
+      "sourceIds": [
+        "rem"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "partikelfilter",
+      "title": "Korta vinterresor kan fylla partikelfiltret",
+      "kind": "usage-risk",
+      "category": "engine",
+      "description": "Filtret behöver varm motor för att bränna bort sot. Vid upprepade korta turer i kyla kan rengöringen utebli.",
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [
+          "d2-120"
+        ],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Dieselmotorerna i V40 enligt instruktionsboken för 2016."
+      },
+      "symptoms": [
+        "Displayen varnar för fullt sotfilter."
+      ],
+      "advice": "Fråga hur bilen har körts. Om varningen återkommer efter körning enligt instruktionsboken, be om diagnos före köp.",
+      "sourceIds": [
+        "filter"
+      ],
+      "action": "check"
+    },
+    {
+      "id": "bakvagn",
+      "title": "Lyssna efter glapp i bakvagnen",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "Auto Bild lyfter slitna bakvagnsbussningar på V40 med höga miltal.",
+      "priority": 4,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Generationsövergripande tyskt begagnattest. Ingen svensk felfrekvens anges."
+      },
+      "symptoms": [
+        "Klonk från bakvagnen eller anmärkning på bussningar i besiktningsprotokollet."
+      ],
+      "advice": "Be verkstaden lokalisera eventuellt glapp på lyft och lämna pris på åtgärden.",
+      "sourceIds": [
+        "begtest"
+      ],
+      "action": "check"
+    },
+    {
+      "id": "rostskydd",
+      "title": "Kontrollera plåten bakom innerskärmarna",
+      "kind": "general-check",
+      "category": "rust",
+      "description": "Vi Bilägares testbil hade väl tätade skarvar och vax i hålrummen. Filtmaterialet i hjulhusen kunde däremot hålla fukt.",
+      "priority": 5,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "Halvkombi"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Rosttest av en tidigare V40-halvkombi i samma generation. Det enskilda exemplarets skick behöver bedömas separat."
+      },
+      "symptoms": [
+        "Fuktigt material eller synliga rostangrepp i hjulhusen."
+      ],
+      "advice": "Be att få se hjulhus och underrede på lyft, särskilt om tidigare rostskydd eller skadereparationer saknar dokumentation.",
+      "sourceIds": [
+        "rost"
+      ],
+      "action": "check"
+    }
+  ],
+  "sources": [
+    {
+      "id": "volvo",
+      "title": "Volvos motorkoder och växellådsalternativ för V40 modellår 2016",
+      "url": "https://www.volvocars.com/se/support/car/v40/2016/article/13eef576e2ea6837c0a801e800aedb7f/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "filter",
+      "title": "Volvos svenska instruktionsbok om partikelfiltret i V40 2016",
+      "url": "https://www.volvocars.com/se/support/car/v40/2016/article/1d55b37be21cadc8c0a801e8011420c5/dc7863d3da0acf6cc0a801e801655d29/9d81a9d98140ed59c0a801e80085cc52/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "begtest",
+      "title": "Auto Bilds begagnattest av V40",
+      "url": "https://www.autobild.de/artikel/volvo-v40-gebrauchtwagen-test-13189343.html",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "rem",
+      "title": "Vi Bilägare om Volvos ändrade bytesintervall för kamremmen",
+      "url": "https://www.vibilagare.se/bilfragan/bilfragan-varfor-sankt-intervall-byte-av-kamrem-i-min-volvo",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "volvo-uk",
+      "title": "Volvo Cars brittiska redogörelse för insugskampanjen",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/02281044/filing-history/MzI0NDg2OTg0MGFkaXF6a2N4/document",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "kampanj",
+      "title": "Volvo Sveriges information om återkallelser",
+      "url": "https://www.volvocars.com/se/l/aterkallelse/",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "rost",
+      "title": "Vi Bilägares rostundersökning av V40-halvkombin",
+      "url": "https://www.vibilagare.se/test/rost/rosttest-volvo-v40-2012-0",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "pris-a",
+      "title": "Blocket, Volvo V40 D2 i Malmö",
+      "url": "https://www.blocket.se/mobility/item/28594735",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "pris-b",
+      "title": "Blocket, Volvo V40 D2 i Sundsvall",
+      "url": "https://www.blocket.se/mobility/item/27530311",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": "pris-c",
+      "title": "Blocket, Volvo V40 D2 i Kungsbacka",
+      "url": "https://www.blocket.se/mobility/item/27945088",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": null,
+    "generatedAt": "2026-12-05",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2016,
+    "to": 2016
+  },
+  "priceObservations": [
+    {
+      "label": "D2 manuell, Malmö",
+      "year": 2016,
+      "mileageMil": 13844,
+      "priceSek": 99900,
+      "observedAt": "2026-12-05",
+      "sourceIds": [
+        "pris-a"
+      ]
+    },
+    {
+      "label": "D2 manuell, Sundsvall",
+      "year": 2016,
+      "mileageMil": 14179,
+      "priceSek": 99900,
+      "observedAt": "2026-12-05",
+      "sourceIds": [
+        "pris-b"
+      ]
+    },
+    {
+      "label": "D2 manuell, Kungsbacka, obligatorisk registreringsavgift 995 kr tillkommer",
+      "year": 2016,
+      "mileageMil": 16400,
+      "priceSek": 99900,
+      "observedAt": "2026-12-05",
+      "sourceIds": [
+        "pris-c"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "Vilket datum och miltal står på fakturan för kamremsbytet?",
+    "Kan Volvo bekräfta att alla återkallelser är utförda?",
+    "Har partikelfiltret gett återkommande varningar?",
+    "Finns glapp i bakvagnen eller rost bakom innerskärmarna?",
+    "Får de som brukar åka med plats i baksätet?"
+  ]
+}
