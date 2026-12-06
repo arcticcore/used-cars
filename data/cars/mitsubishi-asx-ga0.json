@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 2,
+  "id": "mitsubishi-asx-ga0",
+  "brand": "Mitsubishi",
+  "model": "ASX",
+  "generation": "I (GA0)",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 100000,
+  "summary": "ASX 1.6 passar den som vill ha en liten framhjulsdriven SUV med bekväma framstolar och lättbegripliga reglage. ADAC fann att fjädringen fungerade bra på långresa, men att kupén blev bullrig i hög fart och att baksätet var trångt. Svenska exemplar från 2015 annonserades för 79 900–89 900 kr. Jämför framför allt bromsvärden och dokumenterade återkallelser innan du väljer bil.",
+  "researchTasks": [
+    "Bekräfta svenska kampanjnummer och vilka chassinummer som omfattas hos Mitsubishi.",
+    "Komplettera med svenskt verkstadsunderlag om koppling och växellåda vid höga miltal samt ett rosttest av just modellår 2015."
+  ],
+  "variants": [
+    {
+      "id": "16-mivec",
+      "label": "1.6 MIVEC ClearTec 117 hk",
+      "fuel": "petrol",
+      "engineCodes": [
+        "4A92"
+      ],
+      "timingDrive": "chain",
+      "yearFrom": 2015,
+      "yearTo": 2015,
+      "transmission": "Manuell",
+      "buyerSummary": "Bensinmotorn har kamkedja och saknar turbo. Den behöver varvas vid omkörning. Urvalet gäller framhjulsdrivna bilar med manuell låda. Prova accelerationen på en påfart om du ofta kör med passagerare och packning.",
+      "sourceIds": [
+        "adac",
+        "motor",
+        "privat"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "bromsar",
+      "title": "Kontrollera parkeringsbromsen och jämför bromsvärdena",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "I tysk besiktningsstatistik fick ASX återkommande anmärkningar på parkeringsbromsen och på rostiga eller repiga bromsskivor. Mitsubishi har också dokumenterat att vatten kan tränga in i bakre bromsok och att parkeringsbromsens justering kan fallera.",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Besiktningsunderlaget gäller generationen. Den australiska kampanjen omfattade vissa bilar 2012–2016. Svensk kampanjstatus behöver kontrolleras för varje bil."
+      },
+      "symptoms": [
+        "Svag parkeringsbroms, ojämn bromsverkan eller tidigare anmärkning på bromsskivorna."
+      ],
+      "advice": "Be om senaste besiktningsprotokollet och eventuellt reparationskvitto. Vid oklar bromsverkan, begär bromsprov på verkstad före köp.",
+      "sourceIds": [
+        "adac",
+        "broms"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "torkare",
+      "title": "Vindrutetorkarnas länkage kan lossna",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "Vatten kan nå kulleden i torkarlänkaget. Rost och slitage kan få leden att lossna så att torkarna stannar.",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "EU:s kampanjuppgift gäller vissa ASX av modellår 2011–2015."
+      },
+      "symptoms": [
+        "Torkarna rör sig onormalt eller stannar. En fungerande torkare visar bara hur den fungerar vid provet."
+      ],
+      "advice": "Prova torkarna med spolare och be Mitsubishi kontrollera chassinumret för att se om åtgärden är utförd.",
+      "sourceIds": [
+        "torkare"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "avgassystem",
+      "title": "Spricka vid slutrörets svets",
+      "kind": "known-problem",
+      "category": "other",
+      "description": "Vibrationer kan belasta svetsen mellan slutljuddämparen och slutröret så att röret lossnar.",
+      "priority": 3,
+      "appliesTo": {
+        "variantIds": [
+          "16-mivec"
+        ],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Tysk kampanjuppgift för vissa ASX med bensinmotorn 4A92 byggda juni 2010–november 2017."
+      },
+      "symptoms": [
+        "Slutröret sitter löst eller verkstaden ser en spricka vid ljuddämparen."
+      ],
+      "advice": "Be verkstaden kontrollera infästningen på lyft och slå upp kampanjen med bilens chassinummer.",
+      "sourceIds": [
+        "motor",
+        "adac"
+      ],
+      "action": "resolve-before-buying"
+    },
+    {
+      "id": "rost",
+      "title": "Leta efter smuts och rost vid bakskärmarnas kanter",
+      "kind": "general-check",
+      "category": "rust",
+      "description": "I Vi Bilägares test hade underredet ett täckande slitskydd, men bakskärmarna hade en kant som samlade smuts och hålrummen saknade invändig behandling.",
+      "priority": 4,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [
+          "SUV"
+        ],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Testet gjordes på en fyrhjulsdriven diesel 2010 i samma generation. Använd fynden som kontrollpunkter på 2015 års bensinbil."
+      },
+      "symptoms": [
+        "Packad smuts, lackblåsor eller synliga rostangrepp i bakre hjulhusen."
+      ],
+      "advice": "Be att få se de rengjorda skärmkanterna och underredet. Om bilen rostskyddats i efterhand, fråga vilka ytor som behandlades.",
+      "sourceIds": [
+        "rost"
+      ],
+      "action": "check"
+    }
+  ],
+  "sources": [
+    {
+      "id": "adac",
+      "title": "ADAC:s begagnatguide för ASX 2010–2021",
+      "url": "https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0319-mitsubishi-asx-2010-2021-bericht.pdf",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "motor",
+      "title": "ADAC:s tekniska data för ASX 1.6 och kampanj för motorn 4A92",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mitsubishi/asx/1generation-facelift-2/281887/",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "broms",
+      "title": "Mitsubishis anmälan om parkeringsbromsen till Australiens återkallelseregister",
+      "url": "https://www.vehiclerecalls.gov.au/recalls/rec-001044",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "torkare",
+      "title": "EU:s säkerhetsmeddelande om vindrutetorkarnas länkage på ASX",
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/notification/detail/pdf/327235/en",
+      "kind": "recall",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "rost",
+      "title": "Vi Bilägares svenska rosttest av första generationens ASX",
+      "url": "https://www.vibilagare.se/test/rost/rosttest-mitsubishi-asx-18d-4wd-komfort",
+      "kind": "independent-test",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "bankeryd",
+      "title": "Blocket, ASX 1.6 i Bankeryd",
+      "url": "https://www.blocket.se/mobility/item/20090873",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "privat",
+      "title": "Blocket, ASX 1.6 med 14 179 mil",
+      "url": "https://www.blocket.se/mobility/item/27486859",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": "motorvarmare",
+      "title": "Blocket, ASX 1.6 med motorvärmare och 12 644 mil",
+      "url": "https://www.blocket.se/mobility/item/26796068",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": null,
+    "generatedAt": "2026-12-06",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2015,
+    "to": 2015
+  },
+  "priceObservations": [
+    {
+      "label": "1.6 MIVEC manuell, Bankeryd",
+      "year": 2015,
+      "mileageMil": 16570,
+      "priceSek": 89900,
+      "observedAt": "2026-12-06",
+      "sourceIds": [
+        "bankeryd"
+      ]
+    },
+    {
+      "label": "1.6 MIVEC manuell, privatannons",
+      "year": 2015,
+      "mileageMil": 14179,
+      "priceSek": 79900,
+      "observedAt": "2026-12-06",
+      "sourceIds": [
+        "privat"
+      ]
+    },
+    {
+      "label": "1.6 MIVEC manuell, registreringsavgift på 995 kr tillkommer",
+      "year": 2015,
+      "mileageMil": 12644,
+      "priceSek": 89900,
+      "observedAt": "2026-12-06",
+      "sourceIds": [
+        "motorvarmare"
+      ]
+    }
+  ],
+  "viewingChecklist": [
+    "Vilka återkallelser är utförda enligt Mitsubishi?",
+    "Vad visar protokollet om bromsverkan på höger och vänster sida?",
+    "Hur ser slutrörets svets och bakre hjulhusen ut på lyft?",
+    "Går växlarna lätt i, och räcker accelerationen när bilen är lastad?"
+  ]
+}
