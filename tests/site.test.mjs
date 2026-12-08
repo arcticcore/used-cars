@@ -4,6 +4,24 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 const read=p=>readFileSync(p,'utf8');
 const cars=readdirSync('data/cars').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(read(`data/cars/${f}`)));
+test('homepage lists every model once under its target budget and review status', () => {
+  const home = read('dist/index.html');
+  const budgets = [...new Set(cars.map(car => car.budgetTargetSek))].sort((a, b) => a - b);
+  const sections = [...home.matchAll(/<section id="budget-(\d+)"[^>]*>([\s\S]*?)<\/section>/g)];
+  assert.deepEqual(sections.map(match => Number(match[1])), budgets);
+  for (const [, budget, section] of sections) {
+    assert.ok(section.includes(`Bilar runt ${Number(budget).toLocaleString('sv-SE')} kr`));
+    if (budgets.length > 1) assert.ok(home.includes(`href="#budget-${budget}"`));
+    for (const car of cars.filter(car => car.budgetTargetSek === Number(budget))) {
+      const isDraft = car.status === 'draft';
+      const href = `href="/used-cars/${isDraft ? 'forhandsvisning' : 'modeller'}/${car.id}/"`;
+      const list = [...section.matchAll(/<ul[^>]*aria-label="([^"]+)"[^>]*>([\s\S]*?)<\/ul>/g)]
+        .find(match => match[2].includes(href));
+      assert.equal(list?.[1], isDraft ? 'Under arbete · innehållsutkast' : 'Granskade guider', car.id);
+      assert.equal(home.split(href).length - 1, 1, car.id);
+    }
+  }
+});
 test('drafts stay outside published model routes and sitemap, previews are noindex',()=>{
  const sitemap=read('dist/sitemap.xml');
  for(const car of cars){

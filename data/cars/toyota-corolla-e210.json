@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 2,
+  "id": "toyota-corolla-e210",
+  "brand": "Toyota",
+  "model": "Corolla Touring Sports",
+  "generation": "E210",
+  "status": "draft",
+  "market": "SE",
+  "budgetTargetSek": 200000,
+  "summary": "Corolla Touring Sports är kombiversionen. Två svenska annonser för årsmodell 2019 med 1,8-litershybriden låg strax under 200 000 kr trots att mätarställningarna skilde nästan 4 800 mil. Jämför servicehistoriken och be att få se det senaste testet av hybridbatteriet.",
+  "researchTasks": [
+    "Sök svenskt besiktningsunderlag om rost på kombikarossen av årsmodell 2019.",
+    "Undersök vilka motor- och transmissionsfel som finns dokumenterade för den svenska 1,8-litershybriden."
+  ],
+  "variants": [
+    {
+      "id": "18-hybrid",
+      "label": "1,8 Hybrid 122 hk e-CVT",
+      "fuel": "hybrid",
+      "yearFrom": 2019,
+      "yearTo": 2019,
+      "engineCodes": ["2ZR-FXE"],
+      "transmission": "Steglös hybridautomat (e-CVT)",
+      "timingDrive": "chain",
+      "buyerSummary": "Leta efter 1,8 Hybrid eller 122 hk i annonsen. Effekten avser bensinmotorn och elmotorn tillsammans. Toyota sålde också kombin med en 2,0-litershybrid.",
+      "sourceIds": ["toyota-prislista", "adac-corolla", "annons-executive"]
+    }
+  ],
+  "issues": [
+    {
+      "id": "startbatteri",
+      "title": "Fråga om bilen behövt starthjälp",
+      "category": "other",
+      "kind": "known-problem",
+      "priority": 1,
+      "appliesTo": {
+        "variantIds": [],
+        "bodyStyles": [],
+        "transmissions": [],
+        "equipment": [],
+        "label": "ADAC:s tyska bärgningsstatistik för Corolla med första registreringsår 2019. Statistiken omfattar flera utföranden."
+      },
+      "description": "ADAC pekar ut startbatteriet som en orsak till driftstopp. Hybridbatteriet och det lilla 12-voltsbatteriet behöver bedömas var för sig.",
+      "symptoms": ["Bilen har behövt starthjälp flera gånger."],
+      "advice": "Be om resultatet från ett test av 12-voltsbatteriet. Om startproblemen har återkommit, be verkstaden utreda orsaken före köp.",
+      "action": "check",
+      "sourceIds": ["adac-corolla"]
+    },
+    {
+      "id": "hybridhalsokontroll",
+      "title": "Läs rapporten från hybridservicen",
+      "category": "other",
+      "kind": "general-check",
+      "priority": 2,
+      "appliesTo": {
+        "variantIds": ["18-hybrid"],
+        "bodyStyles": [],
+        "transmissions": [],
+        "equipment": [],
+        "label": "Toyota elhybrid. Guiden omfattar Touring Sports 1,8 Hybrid av årsmodell 2019."
+      },
+      "description": "Toyota Sverige beskriver ett belastningstest av hybridbatteriet och en kontroll av kylsystemet. Resultaten samlas i en rapport.",
+      "symptoms": ["Säljaren kan bara visa en servicestämpel eller så finns en anmärkning i rapporten."],
+      "advice": "Jämför rapportens datum och miltal med bilen. Om resultatet saknas eller är oklart, be en verkstad bedöma hybridsystemet.",
+      "action": "check",
+      "sourceIds": ["toyota-hybridservice"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "toyota-prislista",
+      "title": "Toyota Sveriges prislista för Corolla Touring Sports, mars 2019",
+      "url": "https://broschyrarkiv.toyotasverige.se/Corolla_Touring_Sports_CR3A_Cirkaprislista_-2019-03-08----.pdf",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": "adac-corolla",
+      "title": "ADAC om Corolla Touring Sports 1.8 Hybrid Club 2019, teknik och bärgningsstatistik",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/toyota/corolla/e21/297550/",
+      "kind": "other",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": "toyota-hybridservice",
+      "title": "Toyota Sverige om hybridservice och batterikontroll",
+      "url": "https://www.toyota.se/service-verkstad/hybridservice",
+      "kind": "manufacturer",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": "annons-style",
+      "title": "Blocket, Corolla Touring Hybrid Style vid 10 520 mil",
+      "url": "https://www.blocket.se/mobility/item/27541348",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": "annons-executive",
+      "title": "Blocket, Corolla Touring Sports Hybrid Executive vid 15 314 mil",
+      "url": "https://www.blocket.se/mobility/item/26022047",
+      "kind": "market-listings",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "provenance": {
+    "method": "ai-assisted",
+    "provider": "OpenAI",
+    "model": null,
+    "generatedAt": "2026-12-08",
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "focusYears": {
+    "from": 2019,
+    "to": 2019
+  },
+  "priceObservations": [
+    {
+      "label": "Touring Sports 1,8 Hybrid Style med automat.",
+      "year": 2019,
+      "mileageMil": 10520,
+      "priceSek": 199900,
+      "observedAt": "2026-12-08",
+      "sourceIds": ["annons-style"]
+    },
+    {
+      "label": "Touring Sports 1,8 Hybrid Executive med automat.",
+      "year": 2019,
+      "mileageMil": 15314,
+      "priceSek": 199000,
+      "observedAt": "2026-12-08",
+      "sourceIds": ["annons-executive"]
+    }
+  ],
+  "viewingChecklist": [
+    "Stämmer annonsens motorstorlek och årsmodell med bilens handlingar?",
+    "Vid vilket miltal gjordes den senaste hybridhälsokontrollen och vad visade den?",
+    "Har bilen behövt starthjälp sedan 12-voltsbatteriet senast testades eller byttes?"
+  ]
+}

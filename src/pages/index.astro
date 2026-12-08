@@ -1,7 +1,17 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CarCard from '../components/CarCard.astro';
-import {reviewed,drafts} from '../lib/cars';
+import {cars, reviewed, drafts} from '../lib/cars';
+
+const budgets = [...new Set(cars.map(car => car.budgetTargetSek))].sort((a, b) => a - b);
+const sections = budgets.map(budget => ({
+  id: `budget-${budget}`,
+  label: `${budget.toLocaleString('sv-SE')} kr`,
+  lists: [
+    {label: 'Granskade guider', models: reviewed.filter(car => car.budgetTargetSek === budget)},
+    {label: 'Under arbete · innehållsutkast', models: drafts.filter(car => car.budgetTargetSek === budget)},
+  ].filter(list => list.models.length > 0),
+}));
 ---
 <Layout>
   <section class="intro">
@@ -12,21 +22,42 @@ import {reviewed,drafts} from '../lib/cars';
     <input id="model-search" type="search" placeholder="Till exempel Golf, BMW eller Yaris" autocomplete="off"/>
     <p id="search-count" class="small" role="status">{reviewed.length} granskade guider · {drafts.length} utkast</p>
   </section>
-  <section data-model-section><h2>Bilguider</h2>
-    {reviewed.length ? <ul class="model-list">{reviewed.map(car=><CarCard car={car}/>)}</ul> : <p class="muted">Inga guider är mänskligt granskade ännu. Du kan läsa de tydligt märkta utkasten nedan.</p>}
-  </section>
-  {drafts.length>0 && <section data-model-section class="draft-section"><h2>Under arbete</h2><p class="small">Innehållsutkast – inte färdiggranskade köpguider.</p><ul class="model-list">{drafts.map(car=><CarCard car={car} preview/>)}</ul></section>}
+  {sections.length > 1 && <nav id="budget-nav" class="step-nav" aria-label="Hoppa till målbudget">
+    {sections.map(section => <a href={`#${section.id}`}>{section.label}</a>)}
+  </nav>}
+  {sections.map(section => <section id={section.id} data-model-section>
+    <h2>Bilar runt {section.label}</h2>
+    {section.lists.map(list => <div data-model-list>
+      <p class="small">{list.label}</p>
+      <ul class="model-list" aria-label={list.label}>
+        {list.models.map(car => <CarCard car={car} preview={car.status === 'draft'}/>)}
+      </ul>
+    </div>)}
+  </section>)}
   <div id="no-results" class="notice" hidden><p>Ingen bilmodell matchar din sökning.</p><button id="reset-search" type="button">Visa alla modeller</button></div>
 </Layout>
 <script>
 import {matchesSearch} from '../lib/filter.mjs';
-const input=document.querySelector<HTMLInputElement>('#model-search')!;
-const rows=[...document.querySelectorAll<HTMLElement>('[data-model]')];
-function update(){
-  let count=0;
-  for(const row of rows){row.hidden=!matchesSearch(row.dataset.search??'',input.value);if(!row.hidden)count++;}
-  document.querySelector('#search-count')!.textContent=`${count} träffar (guider och märkta utkast)`;
-  document.querySelector<HTMLElement>('#no-results')!.hidden=count>0;
+const input = document.querySelector<HTMLInputElement>('#model-search')!;
+const rows = document.querySelectorAll<HTMLElement>('[data-model]');
+const groups = document.querySelectorAll<HTMLElement>('[data-model-section], [data-model-list]');
+const budgetNav = document.querySelector<HTMLElement>('#budget-nav');
+const status = document.querySelector('#search-count')!;
+const initialStatus = status.textContent;
+
+function update() {
+  const query = input.value.trim();
+  let count = 0;
+  for (const row of rows) {
+    row.hidden = !matchesSearch(row.dataset.search ?? '', query);
+    if (!row.hidden) count++;
+  }
+  for (const group of groups) {
+    group.hidden = !group.querySelector('[data-model]:not([hidden])');
+  }
+  if (budgetNav) budgetNav.hidden = Boolean(query);
+  status.textContent = query ? `${count} ${count === 1 ? 'träff' : 'träffar'}` : initialStatus;
+  document.querySelector<HTMLElement>('#no-results')!.hidden = count > 0 || !query;
 }
 input.addEventListener('input',update);
 document.querySelector('#reset-search')?.addEventListener('click',()=>{input.value='';update();input.focus();});
